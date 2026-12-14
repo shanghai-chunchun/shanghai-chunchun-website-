@@ -1,0 +1,103 @@
+{
+  "settings": {
+    "siteName": "上海纯纯",
+    "englishName": "SHANGHAI CHUNCHUN",
+    "phone": "13301605030",
+    "email": "",
+    "address": "请填写企业正式地址",
+    "copyright": "上海纯纯洗涤有限责任公司"
+  },
+  "slides": [
+    {
+      "title": "创新 筑梦 启未来",
+      "subtitle": "EMBRACE THE FUTURE",
+      "image": "/assets/hero.jpg",
+      "sort": 1
+    }
+  ],
+  "business": [
+    {
+      "title": "智能化洗涤生产",
+      "image": "/assets/business-1.jpg",
+      "description": "专业化设备与标准化流程，提升洗涤效率与品质稳定性。",
+      "sort": 1
+    },
+    {
+      "title": "自动化分拣系统",
+      "image": "/assets/business-2.jpg",
+      "description": "以自动化分拣和流程管理，提升布草处理效率。",
+      "sort": 2
+    },
+    {
+      "title": "中央洗涤服务",
+      "image": "/assets/business-3.jpg",
+      "description": "为酒店及相关客户提供专业、可靠的布草洗涤服务。",
+      "sort": 3
+    }
+  ],
+  "profile": {
+    "title": "上海纯纯",
+    "image": "/assets/factory.jpg",
+    "paragraphs": [
+      "创立于1995年，是中国较早从事于医疗及酒店布草洗涤服务的企业之一。",
+      "公司以专业化、集约化的洗涤服务理念，持续提升服务品质与运营效率。我们坚持以客户需求为核心，持续推进设备升级、流程优化与数字化管理，为客户提供稳定、高效、可靠的洗涤服务。"
+    ]
+  },
+  "news": [
+    {
+      "title": "PURE—上海纯纯符合国际标准的专业洗涤服务",
+      "date": "2026-12-13",
+      "summary": "持续完善生产流程与服务标准，以专业能力为客户创造更多价值。",
+      "image": "",
+      "sort": 1
+    },
+    {
+      "title": "始终处于行业领先地位，持续提供优质的服务",
+      "date": "2026-12-13",
+      "summary": "以先进的设备与规范化管理，推动洗涤服务品质不断提升。",
+      "image": "",
+      "sort": 2
+    },
+    {
+      "title": "用科技改变格局，用实力展示竞争力",
+      "date": "2026-12-13",
+      "summary": "数字化运营、智能化设备与专业团队协同发展。",
+      "image": "",
+      "sort": 3
+    }
+  ],
+  "qualifications": [
+    {
+      "title": "企业资质证书 01",
+      "image": "/assets/certificate-1.jpg",
+      "sort": 1
+    },
+    {
+      "title": "企业资质证书 02",
+      "image": "/assets/certificate-2.jpg",
+      "sort": 2
+    },
+    {
+      "title": "企业资质证书 03",
+      "image": "/assets/certificate-3.jpg",
+      "sort": 3
+    },
+    {
+      "title": "企业资质证书 04",
+      "image": "/assets/certificate-4.jpg",
+      "sort": 4
+    }
+  ],
+  "partners": [
+    {
+      "title": "合作伙伴展示",
+      "image": "/assets/partners.jpg",
+      "sort": 1
+    }
+  ],
+  "video": {
+    "title": "上海纯纯 纯一不杂",
+    "subtitle": "SHANGHAI CHUNCHUN PURE & UNADULTERATED",
+    "url": ""
+  }
+}
